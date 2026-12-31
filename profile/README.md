@@ -2,7 +2,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/portulan-org/.github/main/profile/banner-dark.svg">
   <img alt="Portulan: The home port for your notes, projects, and team." src="https://raw.githubusercontent.com/portulan-org/.github/main/profile/banner.svg">
 </picture>
+Portulan is free, independent software for macOS and Windows, built to steer your projects, structure your knowledge, and support research. Work together in real time on local files hosted on your devices and your team's server.
 
-Portulan is a free, open source, and collaborative note-taking app. Notes are Markdown files stored on your devices, and your group shares them through its own server.
-
-The first release is coming soon. See the [source code](https://github.com/portulan-org/portulan).
+[Website](https://portulan.org) · [Download](https://github.com/portulan-org/portulan/releases/latest) · [Source code](https://github.com/portulan-org/portulan)
